@@ -1,0 +1,17 @@
+@host = https://localhost:7002
+
+POST {{host}}/api/accounts
+Content-Type: application/json
+
+{ "name": "Thandi" }
+
+###
+
+POST {{host}}/api/deposits
+Content-Type: application/json
+
+{ "accountId": 1, "amount": 50 }
+
+###
+
+GET {{host}}/api/accounts/1
